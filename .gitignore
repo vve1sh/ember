@@ -1,0 +1,12 @@
+# never upload: app data, secrets, caches, backups, personal photos
+__pycache__/
+*.pyc
+data/
+secrets/
+.env
+*.env
+*.key
+*.pem
+*.bak*
+*.lnk
+photo-inbox/
